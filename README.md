@@ -1,5 +1,5 @@
 # 🖥️ Démo IA appliquée à la presse — Application web
-
+🔗 **[▶️ Voir l'appli en ligne](https://app-demo-qcyc9f2bnyyhenuuvs5s92.streamlit.app/)**
 Application **Streamlit** interactive qui réunit les deux briques d'IA
 développées dans les projets voisins :
 
